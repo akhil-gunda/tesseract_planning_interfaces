@@ -24,7 +24,13 @@ TrajOpt and TrajOpt IFOPT move profiles, the Descartes contact manager configs a
 `DiscreteContactCheckTask` configs are the exception: a config that is sent replaces the profile's
 copy and starts from the plain config defaults, so a cost config that is sent is enabled.
 
-- `tesseract_planning_interfaces`: message-only metapackage for the instruction and profile interfaces
+- `tesseract_planning_kinematics_msgs`: services for kinematics queries
+
+Group information, forward and inverse kinematics and link visuals.
+The `kinematics_service` node of `revised_planning_server` answers them.
+
+- `tesseract_planning_interfaces`: message-only metapackage for the instruction, profile and
+  kinematics interfaces
 
 ## SysML v2 model
 
