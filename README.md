@@ -26,7 +26,7 @@ copy and starts from the plain config defaults, so a cost config that is sent is
 
 - `tesseract_planning_kinematics_msgs`: services for kinematics queries
 
-Group information, forward and inverse kinematics and link visuals.
+Group information, forward and inverse kinematics, link visuals and profile default values.
 The `kinematics_service` node of `revised_planning_server` answers them.
 
 - `tesseract_planning_interfaces`: message-only metapackage for the instruction, profile and

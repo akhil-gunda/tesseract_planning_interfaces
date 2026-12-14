@@ -4,6 +4,7 @@ project(tesseract_planning_kinematics_msgs)
 find_package(ament_cmake REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(tesseract_planning_profile_msgs REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Contact.msg"
@@ -15,7 +16,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/ComputeFK.srv"
   "srv/ComputeIK.srv"
   "srv/GetLinkVisuals.srv"
-  DEPENDENCIES geometry_msgs
+  "srv/ResolveProfiles.srv"
+  DEPENDENCIES geometry_msgs tesseract_planning_profile_msgs
 )
 
 ament_export_dependencies(rosidl_default_runtime)
